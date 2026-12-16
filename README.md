@@ -4,7 +4,7 @@ Savings for Savings, kids version: a savings tracker for kids, set up and watche
 
 this is a fork of [savings-for-savings](https://github.com/keane3029-lab/savings-for-savings), the adult version. it has its own database and its own accounts.
 
-live site: https://savings-for-savings-kids.duckdns.app (not live yet)
+live site: https://savings-for-savings-kids.duckdns.app
 
 ## Features
 
