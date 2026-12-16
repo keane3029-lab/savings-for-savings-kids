@@ -962,3 +962,120 @@ main > section:nth-of-type(5n+5) h2 { border-top-color: var(--c5); }
   border-color: var(--accent);
   color: var(--on-accent);
 }
+
+/* kid design: a bright, chunky, rounded look for the kids site.
+   same layout and same hooks as the ledger look above; only the palette, shapes and type change. */
+:root {
+  color-scheme: light;
+  --page: #fff4d6;
+  --bg: #ffffff;
+  --ink: #2b2140;
+  --ink-soft: #5b5170;
+  --field: #f6efff;
+  --rule: #2b2140;
+  --accent: #ff7a1a;
+  --accent-press: #e35d0a;
+  --on-accent: #2b2140;
+  --gold: #ffd43b;
+  --gold-ink: #5c4300;
+  --danger: #d6336c;
+  --c1: #ff7a59;
+  --c2: #34c3a6;
+  --c3: #7c5cff;
+  --c4: #ffc233;
+  --c5: #ff5fa2;
+  --line: 3px solid var(--ink);
+  --shadow: 0 6px 0 var(--ink);
+  --display: "Trebuchet MS", "Arial Rounded MT Bold", "Helvetica Rounded", Helvetica, Arial, sans-serif;
+  --sans: "Trebuchet MS", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #1d1638;
+  --bg: #2a2150;
+  --ink: #fff6e0;
+  --ink-soft: #d6cde8;
+  --field: #33295e;
+  --rule: #fff6e0;
+  --accent: #ffa94d;
+  --accent-press: #ffc078;
+  --on-accent: #2b2140;
+  --gold: #ffd43b;
+  --gold-ink: #fff3bf;
+  --danger: #ff8fab;
+  --c1: #ff9d85;
+  --c2: #63e6be;
+  --c3: #a99bff;
+  --c4: #ffd43b;
+  --c5: #ff8fc0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #1d1638;
+    --bg: #2a2150;
+    --ink: #fff6e0;
+    --ink-soft: #d6cde8;
+    --field: #33295e;
+    --rule: #fff6e0;
+    --accent: #ffa94d;
+    --accent-press: #ffc078;
+    --on-accent: #2b2140;
+    --gold: #ffd43b;
+    --gold-ink: #fff3bf;
+    --danger: #ff8fab;
+    --c1: #ff9d85;
+    --c2: #63e6be;
+    --c3: #a99bff;
+    --c4: #ffd43b;
+    --c5: #ff8fc0;
+  }
+}
+
+body {
+  background-image: radial-gradient(circle, rgba(124, 92, 255, 0.12) 2px, transparent 2px);
+  background-size: 28px 28px;
+}
+
+h1,
+h2 {
+  text-shadow: 2px 2px 0 var(--c4);
+}
+
+header h1 {
+  text-shadow: 4px 4px 0 var(--c2);
+}
+
+button,
+input,
+select,
+textarea,
+nav,
+section,
+.undo-bar,
+.theme-toggle,
+.undo-btn {
+  border-radius: 18px !important;
+}
+
+nav a,
+.theme-toggle {
+  border-radius: 999px !important;
+}
+
+button,
+.theme-toggle {
+  font-weight: 800;
+}
+
+button:hover,
+.theme-toggle:hover {
+  transform: translateY(-2px);
+}
+
+main > section,
+nav.card {
+  border-width: 3px;
+}
