@@ -12,10 +12,15 @@ create table if not exists schedules (
 
 alter table schedules enable row level security;
 
--- same open policies as the other tables
-create policy "anon read schedules" on schedules for select to anon using (true);
-create policy "anon insert schedules" on schedules for insert to anon with check (true);
-create policy "anon update schedules" on schedules for update to anon using (true);
-create policy "anon delete schedules" on schedules for delete to anon using (true);
+-- schedules follow the goal they belong to, owner only
+create policy "owner read schedules" on schedules for select to authenticated
+  using (exists (select 1 from goals g where g.id = schedules.goal_id and g.owner_id = auth.uid()));
+create policy "owner insert schedules" on schedules for insert to authenticated
+  with check (exists (select 1 from goals g where g.id = schedules.goal_id and g.owner_id = auth.uid()));
+create policy "owner update schedules" on schedules for update to authenticated
+  using (exists (select 1 from goals g where g.id = schedules.goal_id and g.owner_id = auth.uid()))
+  with check (exists (select 1 from goals g where g.id = schedules.goal_id and g.owner_id = auth.uid()));
+create policy "owner delete schedules" on schedules for delete to authenticated
+  using (exists (select 1 from goals g where g.id = schedules.goal_id and g.owner_id = auth.uid()));
 
-grant select, insert, update, delete on schedules to anon;
+grant select, insert, update, delete on schedules to authenticated;
