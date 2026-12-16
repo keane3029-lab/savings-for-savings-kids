@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dashboard | Savings for Savings</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Savings for Savings</h1>
+    <nav class="card">
+      <a href="index.html">home</a>
+      <a href="goals.html">goals</a>
+      <a href="dashboard.html">dashboard</a>
+      <a href="login.html">sign in</a>
+      <a href="secret.html">secret</a>
+      <a href="about.html">about</a>
+      <a href="report.html">report</a>
+      <button type="button" class="theme-toggle" id="theme-toggle">dark mode</button>
+    </nav>
+
+    <section class="card">
+      <h2>totals</h2>
+      <p id="dash-status" class="tagline">loading...</p>
+      <div class="bar"><div class="bar-fill" id="total-fill"></div></div>
+      <p class="totals-line"><strong id="total-pct">0.0%</strong> of everything you are aiming for</p>
+      <p><strong id="total-saved">0.00</strong> saved</p>
+      <p><strong id="total-left">0.00</strong> still to go</p>
+      <p><strong id="total-target">0.00</strong> target across all goals</p>
+      <p><strong id="goal-count">0</strong> goals, <strong id="goals-hit">0</strong> hit</p>
+    </section>
+
+    <section class="card">
+      <h2>deposits by month</h2>
+      <p class="tagline">the last six months, all goals together.</p>
+      <div id="dash-months" class="months"></div>
+      <p id="month-readout" class="tagline" aria-live="polite"></p>
+    </section>
+
+    <section class="card span-2">
+      <h2>by goal</h2>
+      <div class="dash-controls">
+        <label>sort
+          <select id="dash-sort">
+            <option value="closest">closest to done</option>
+            <option value="most">most saved</option>
+            <option value="togo">most to go</option>
+            <option value="deadline">deadline soonest</option>
+          </select>
+        </label>
+        <label>show
+          <select id="dash-filter">
+            <option value="all">all</option>
+            <option value="open">in progress</option>
+            <option value="hit">hit</option>
+          </select>
+        </label>
+      </div>
+      <ul id="dash-goals" class="dash-goals"></ul>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

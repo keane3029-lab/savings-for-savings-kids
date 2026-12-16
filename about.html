@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>about | Savings for Savings</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Savings for Savings</h1>
+    <nav class="card">
+      <a href="index.html">home</a>
+      <a href="goals.html">goals</a>
+      <a href="dashboard.html">dashboard</a>
+      <a href="login.html">sign in</a>
+      <a href="secret.html">secret</a>
+      <a href="about.html">about</a>
+      <a href="report.html">report</a>
+      <button type="button" class="theme-toggle" id="theme-toggle">dark mode</button>
+    </nav>
+
+    <section class="card">
+      <h2>about</h2>
+      <p><strong>Savings for Savings is a savings tracker for savings.</strong> make a goal, log deposits, and watch the bar fill up.</p>
+      <p>this one only does one job: <em>pick something you are saving for, put a number on it, and keep track of every deposit until you get there.</em></p>
+      <p class="tagline">built by <strong>keane</strong>. plain html, js, css, with <strong>supabase</strong> for storage and sign in.</p>
+    </section>
+
+    <section class="card">
+      <h2>what you can do</h2>
+      <ul>
+        <li><strong>make a goal.</strong> give it a name, pick an emoji so it is easy to spot, and set a target amount.</li>
+        <li><strong>log deposits.</strong> every time you put money toward a goal, add the amount to its deposit log. the log stays with the goal so you can see how you got there.</li>
+        <li><strong>watch the bar.</strong> each goal shows a progress bar and a percentage. the bar fills as your deposits add up.</li>
+        <li><strong>hit it.</strong> when a goal reaches <strong>100%</strong>, it turns <em>gold</em> so you know you got there.</li>
+        <li><strong>see the whole picture.</strong> the dashboard puts your goals together so you can check where everything stands at once.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>how to use it</h2>
+      <ol>
+        <li>open <a href="goals.html">goals</a> and make your <strong>first goal</strong>. start with one thing you actually want.</li>
+        <li>after each deposit, log it under that goal. <strong>small amounts count.</strong> the point is the habit of logging them.</li>
+        <li>check the bar when you need a push. a goal you keep coming back to is a goal you are <em>more likely to reach</em>.</li>
+        <li>sign in if you want your goals to <strong>follow you across devices</strong>. without signing in, you can still look around the site.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>sign in</h2>
+      <p>sign in uses an <strong>email and password</strong>. you can make an account from the sign in page with a username, an email, and a password. <strong>there is no email confirmation step</strong>, so you can start right away.</p>
+      <p>your goals and deposits are stored in <strong>supabase</strong>, tied to your account. signing in is what keeps them the same on every device you use.</p>
+    </section>
+
+    <section class="card">
+      <h2>how it is built</h2>
+      <p>there is <strong>no framework</strong>. the pages are plain html, the behavior is plain js, and the look is plain css. supabase handles the database and sign in. the site is deployed on <strong>vercel</strong> from the <strong>main branch</strong> of the public repo, so what is on main is what people see.</p>
+      <p>the repo is <a href="https://github.com/keane3029-lab/savings-for-savings">keane3029-lab/savings-for-savings</a> on github. if you want to read the code, change it, or point out something broken, start there.</p>
+    </section>
+
+    <section class="card">
+      <h2>the look</h2>
+      <p>the design is <em>plain on purpose</em>. a white page, black text, and <strong>one blue</strong> for the things you can tap. the progress bar is black, and a goal you hit turns <strong>gold</strong>. nothing glows, and nothing is decorated.</p>
+    </section>
+  </main>
+</body>
+</html>
